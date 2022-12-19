@@ -83,7 +83,7 @@ Encontramos 8 decisiones en nuestro código.
 ![image](https://user-images.githubusercontent.com/114437997/208507006-74013e83-03b4-42d5-b289-bae687aed49c.png)
 
 
-8) Para los trozos de código que incluyan decisiones, proponga conjunto de casos de prueba para alcanzar cobertura MC/DC. 
+# 8) Para los trozos de código que incluyan decisiones, proponga conjunto de casos de prueba para alcanzar cobertura MC/DC. 
 Se satisface cuando cada posible valor de una condición determina la salida de la decisión al menos una vez.
 
 - PRIMERA DECISIÓN
@@ -124,7 +124,7 @@ Se satisface cuando cada posible valor de una condición determina la salida de 
 
 ![image](https://user-images.githubusercontent.com/114437997/208507359-ba73195a-e35e-405c-acf7-f43c7f975c5c.png)
 
-9) Comente los resultados del número de los casos de pruebas conseguidos en los apartados 4, 5 y 6 ¿qué podría decirse algo de la cobertura alcanzada?
+# 9) Comente los resultados del número de los casos de pruebas conseguidos en los apartados 4, 5 y 6 ¿qué podría decirse algo de la cobertura alcanzada?
 
 
 
