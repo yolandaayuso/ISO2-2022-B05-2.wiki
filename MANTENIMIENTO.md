@@ -1,4 +1,4 @@
-# . Acciones perfectivas y correctivas detectadas
+# Acciones perfectivas y correctivas detectadas
 En la herramienta PMD, FindBugs y Checkstyle, se comprueban las mejoras que podemos realizar a nuestro proyecto una vez finalizado en cuanto a funcionalidad, para presentarle a nuestro cliente un correcto código.
 Podemos clasificar estos fallos en:
 - Correctivos: permiten localizar y eliminar defectos que en un futuro o incluso en la ejecución pudieran ir causando fallos.
