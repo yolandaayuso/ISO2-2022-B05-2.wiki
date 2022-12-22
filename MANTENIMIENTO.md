@@ -93,8 +93,10 @@ Según lo debatido por los dos integrantes, el plan comienza el 21/12/2022 y fin
 ----DESPÚES MEJORAR----------
 ![image](https://user-images.githubusercontent.com/114437997/209100367-4b1e161a-51a1-4438-a949-b13f3198ae43.png) -mAGIC NUMBERS CORREGIDOS
 
-![image](https://user-images.githubusercontent.com/114437997/209104898-b3f53947-03ac-47b9-a623-8e1d31f2eb4f.png)-- spaces corregidos
+![image](https://user-images.githubusercontent.com/114437997/209104898-b3f53947-03ac-47b9-a623-8e1d31f2eb4f.png) -- spaces corregidos
+
+![image](https://user-images.githubusercontent.com/114437997/209105833-d348a02a-c7c4-4118-b342-c54659979336.png) -- imports no usados arreglados
 
 
-
+![image](https://user-images.githubusercontent.com/114437997/209106746-5d0f125c-d9ff-460f-989e-20afed4e0d60.png) --useless parenthesis arreglado
 
