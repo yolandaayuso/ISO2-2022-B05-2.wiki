@@ -146,3 +146,13 @@ Según lo debatido por los dos integrantes, el plan comienza el 21/12/2022 y fin
 A las 11.34 del día 22 de Diciembre de 2022, los desarrolladores se han reunido, para revisar si los cambios realizados en el código, tras corregir los errores, se han realizado correctamente.
 Al comprobar que no ha habido ningún imprevisto, ni incoherencia, se ha decidido realizar los pull request de cada rama issue con la rama mantenimiento.
 Por último, se ha realizado el pull request de la rama mantenimiento con la rama main.
+
+
+# 10. Comparación estado inicial con estado final.
+
+![image](https://user-images.githubusercontent.com/114437997/209118928-b18e2d7b-d1f8-4bbd-a77e-15a773bb3df3.png)
+
+En la imagen se puede observar, que se ha conseguido solucionar los errores ocasionados que se proporcionaban en la pestaña PMD.
+
+Respecto al checkstyle, también se han reducido notablemente el número de errores generados, ya que algunos de ellos no hemos considerado oportunos de corregir.
+
