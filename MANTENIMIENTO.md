@@ -8,18 +8,27 @@ Podemos clasificar estos fallos en:
 - **CAMBIOS CORRECTIVOS**
 
 1.Asignar los números mágicos (valores numéricos literales) a nuevas variables (tanto en la clase Principal como en la clase Triangulo), este cambio es respecto al coding
+
 2. Respecto a withespace debemos corregir todo lo relacionado, ya que tanto en la clase Triangulo, como en la Principal, se generan errores debido a ello.
+
 3. UnusedImports, en la clase Principal (Unused import java.util.InputMismatchException.)
+
 4. RightCurly en la clase triangulo, respecto a los bloques.
+
 5. Useless parentheses en la clase Triangulo.
+
 6. Realizar un constructor en la clase Principal(HideUtilityClassConstructor), relacionado al aspecto de diseño. 
+
 
 - **CAMBIOS PERFECTIVOS**
 1. Añadir documentación a las clases del proyecto, este cambio es respecto a javadoc.
+
 2. Reducir lineas a 80 caracteres **No se realizara**.
+
 3. Renombrar la variable local cos_lado en todos los metodos de calcular los angulos utilizando pattern '^[a-z][a-zA-Z0-9]*$').
 
-# 2. Análisis exploratorio del impacto de cada uno de los posibles cambios
+
+# 2. Análisis exploratorio del impacto de cada uno de los posibles cambios.
 
 Tras reunirnos, decidimos que debíamos controlar y cambiar/corregir esos errores, ya que ayudarían a que nuestro código funcionara correctamente, coherencia de valores y sobre todo encontramos una gran importancia a la hora de javadoc, ya que proporcionaría al cliente, una aportación de gran utilidad a la hora de explorar el código, ya bien sea para futuras modificaciones o porque le interese cómo hemos fundamentado y plasmado sus requisitos.
 Además, todo apunta, que tras realizar dichos cambios y mejoras, el rendimiento de nuestro programa, sin duda, mejorará.
