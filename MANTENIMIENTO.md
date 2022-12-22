@@ -141,4 +141,8 @@ Según lo debatido por los dos integrantes, el plan comienza el 21/12/2022 y fin
 
 
 
+# 9. Realización de pull requests sobre la rama mantenimiento tras corregir los cambios.
 
+A las 11.34 del día 22 de Diciembre de 2022, los desarrolladores se han reunido, para revisar si los cambios realizados en el código, tras corregir los errores, se han realizado correctamente.
+Al comprobar que no ha habido ningún imprevisto, ni incoherencia, se ha decidido realizar los pull request de cada rama issue con la rama mantenimiento.
+Por último, se ha realizado el pull request de la rama mantenimiento con la rama main.
