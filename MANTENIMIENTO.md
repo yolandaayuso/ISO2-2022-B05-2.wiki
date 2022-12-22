@@ -45,15 +45,25 @@ El grupo cuenta con dos desarrolladores:
 - Raúl González Velázquez.
 
 La asiganción de las tareas, queda refeljada en los diferentes issues:
----Yolanda----
+
+- Desarrrolador Yolanda
+
 [mantenimiento 1](https://github.com/yolandaayuso/ISO2-2022-B05-2/issues/1)
+
 [mantenimiento 2](https://github.com/yolandaayuso/ISO2-2022-B05-2/issues/2)
+
 [mantenimiento 3](https://github.com/yolandaayuso/ISO2-2022-B05-2/issues/3)
+
 [mantenimiento 4](https://github.com/yolandaayuso/ISO2-2022-B05-2/issues/4)
----Raúl----
+
+- Desarrrolador Raúl
+
 [mantenimiento 5](https://github.com/yolandaayuso/ISO2-2022-B05-2/issues/5)
+
 [mantenimiento 6](https://github.com/yolandaayuso/ISO2-2022-B05-2/issues/6)
+
 [mantenimiento 7](https://github.com/yolandaayuso/ISO2-2022-B05-2/issues/7)
+
 [mantenimiento 8](https://github.com/yolandaayuso/ISO2-2022-B05-2/issues/8)
 
 
