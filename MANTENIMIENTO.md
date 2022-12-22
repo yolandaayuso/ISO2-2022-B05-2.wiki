@@ -97,6 +97,17 @@ Según lo debatido por los dos integrantes, el plan comienza el 21/12/2022 y fin
 
 ![image](https://user-images.githubusercontent.com/114437997/209105833-d348a02a-c7c4-4118-b342-c54659979336.png) -- imports no usados arreglados
 
-
 ![image](https://user-images.githubusercontent.com/114437997/209106746-5d0f125c-d9ff-460f-989e-20afed4e0d60.png) --useless parenthesis arreglado
+
+![image](https://user-images.githubusercontent.com/72313586/209108451-3584f01a-e74f-425b-a1f7-42930b1c4461.png) -- RigthCurly arreglado
+
+![image](https://user-images.githubusercontent.com/72313586/209111343-e23ba429-81a0-49d8-9964-31755ccdabf1.png) -- constructor generado
+
+![image](https://user-images.githubusercontent.com/72313586/209113162-ae1610e5-c251-4615-b4eb-e0d75652d8cc.png) -- comments javadoc arreglado
+
+![image](https://user-images.githubusercontent.com/72313586/209113778-92082c8d-38aa-404e-8760-3081decfce1c.png) -- correción nombre cosenos
+ 
+
+
+
 
