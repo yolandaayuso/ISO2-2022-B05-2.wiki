@@ -71,6 +71,9 @@ Según lo debatido por los dos integrantes, el plan comienza el 21/12/2022 y fin
 
 
 # 8. Valoración del resultado de los cambios
+## ANTES DEL CAMBIO
+
+- Se puede observar como encontramos diferentes errores generados, entre ellos, los que se mencionan que van a ser mejorados.
 
 ![image](https://user-images.githubusercontent.com/114437997/209026032-591edf70-c122-4c9f-9280-c806b13d230b.png)
 ![image](https://user-images.githubusercontent.com/114437997/209026071-ac3bc2a6-034c-4b21-bea9-739c891a72cf.png)
@@ -89,23 +92,41 @@ Según lo debatido por los dos integrantes, el plan comienza el 21/12/2022 y fin
 ![image](https://user-images.githubusercontent.com/114437997/209026411-17b1b98f-bb37-48f9-a62c-c90627eaea7b.png)
 
 
+## DESPUÉS DE MEJORAR
 
-----DESPÚES MEJORAR----------
-![image](https://user-images.githubusercontent.com/114437997/209100367-4b1e161a-51a1-4438-a949-b13f3198ae43.png) -mAGIC NUMBERS CORREGIDOS
+- Se puede observar, que tras los cambios realizados, ese error si lo buscamos ya ha desaparecido.
 
-![image](https://user-images.githubusercontent.com/114437997/209104898-b3f53947-03ac-47b9-a623-8e1d31f2eb4f.png) -- spaces corregidos
+  - issue1:
 
-![image](https://user-images.githubusercontent.com/114437997/209105833-d348a02a-c7c4-4118-b342-c54659979336.png) -- imports no usados arreglados
+![image](https://user-images.githubusercontent.com/114437997/209100367-4b1e161a-51a1-4438-a949-b13f3198ae43.png)
 
-![image](https://user-images.githubusercontent.com/114437997/209106746-5d0f125c-d9ff-460f-989e-20afed4e0d60.png) --useless parenthesis arreglado
+  - issue2: 
 
-![image](https://user-images.githubusercontent.com/72313586/209108451-3584f01a-e74f-425b-a1f7-42930b1c4461.png) -- RigthCurly arreglado
+![image](https://user-images.githubusercontent.com/114437997/209104898-b3f53947-03ac-47b9-a623-8e1d31f2eb4f.png) 
 
-![image](https://user-images.githubusercontent.com/72313586/209111343-e23ba429-81a0-49d8-9964-31755ccdabf1.png) -- constructor generado
+  - issue3:
 
-![image](https://user-images.githubusercontent.com/72313586/209113162-ae1610e5-c251-4615-b4eb-e0d75652d8cc.png) -- comments javadoc arreglado
+![image](https://user-images.githubusercontent.com/114437997/209105833-d348a02a-c7c4-4118-b342-c54659979336.png) 
 
-![image](https://user-images.githubusercontent.com/72313586/209113778-92082c8d-38aa-404e-8760-3081decfce1c.png) -- correción nombre cosenos
+  - issue4:
+
+![image](https://user-images.githubusercontent.com/114437997/209106746-5d0f125c-d9ff-460f-989e-20afed4e0d60.png) 
+
+  - issue5:
+
+![image](https://user-images.githubusercontent.com/72313586/209108451-3584f01a-e74f-425b-a1f7-42930b1c4461.png) 
+
+  - issue6:
+
+![image](https://user-images.githubusercontent.com/72313586/209111343-e23ba429-81a0-49d8-9964-31755ccdabf1.png) 
+
+  - issue7:
+
+![image](https://user-images.githubusercontent.com/72313586/209113162-ae1610e5-c251-4615-b4eb-e0d75652d8cc.png) 
+
+  - issue8:
+
+![image](https://user-images.githubusercontent.com/72313586/209113778-92082c8d-38aa-404e-8760-3081decfce1c.png) 
  
 
 
