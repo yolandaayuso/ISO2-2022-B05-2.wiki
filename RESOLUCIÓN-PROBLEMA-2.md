@@ -4,16 +4,29 @@
 
 # 2) Identificar las variables que se deben tener en cuenta para probar el método de interés
 
+- Lado 1: representa las dimensiones del lado 1.
+
+- Lado 2: representa las dimensiones del lado 2.
+
+- Lado 3: representa las dimensiones del lado 3.
+
 ![image](https://user-images.githubusercontent.com/114437997/208504826-3af29afa-37f8-47bf-ac93-d3d7222881c7.png)
+
+1 Siendo infinito un número entero positivo que desee para definir al lado
 
 # 3) Identificar los valores de pruebas para cada una de las variables anteriores usando las tres técnicas vistas en teoría, especificando para cada una cual es la que ha sido usada. 
 
 Para tener un buen conjunto de pruebas, lo correcto es definir las particiones de equivalencia para las variables definidas en el apartado anterior. Estas particiones sirven para disminuir el número de casos de prueba. Además, tenemos que detallar los valores límites (seleccionan los valores situados en los límites de las clases de equivalencia) y esto da lugar a dos tipos de variante:
+
 -variante ligera
+
 -variante pesada
+
 Las clases de equivalencia para nuestro ejercicio son los siguientes:
 
 ![image](https://user-images.githubusercontent.com/114437997/208505140-90bbbcee-d0de-480b-a4c7-abcdfb9eb112.png)
+
+
 
 # 4) Calcular el número máximo posible de casos de pruebas que se podrían generar a partir de los valores de pruebas (combinatoria). 
 
@@ -32,6 +45,12 @@ En esta técnica todos los valores deben usarse al menos una vez. No tenemos que
 
 
 # 6) Defina conjuntos de pruebas para alcanzar cobertura pairwaise usando el algoritmo explicado en clase. Se pueden comprobar los resultados con el programa PICT2.
+
+Tenemos en cuenta los valores de los puntos anteriores. Agrupamos las variables por pares con sus posibles valores y obtenemos el siguiente resultado:
+
+![image](https://user-images.githubusercontent.com/72313586/209198561-48c7fed3-7aaa-4aaf-9b8b-d676b35d5c2a.png)
+
+Para facilitar la compresión y el análisis de datos juntamos las tres tablas anteriores en una sola, obteniendo el siguiente resultado:
 
 ![image](https://user-images.githubusercontent.com/114437997/208506305-992dcfe6-82af-4378-8cd8-707a6f5d69b4.png)
 
@@ -127,4 +146,12 @@ Se satisface cuando cada posible valor de una condición determina la salida de 
 # 9) Comente los resultados del número de los casos de pruebas conseguidos en los apartados 4, 5 y 6 ¿qué podría decirse algo de la cobertura alcanzada?
 
 
+En el punto 4, hablábamos, inicialmente de que los casos de pruebas son infinitos. Sin embargo, fijándonos en las clases de equivalencia éramos capaces de reducir este número hasta 125 casos de pruebas. Aunque, visto así, pasar desde un número infinito a 125 parece una reducción más que considerable, incluso se podría pensar que es un número razonable, en la práctica es muy complejo realizar tantos casos de pruebas para un programa como el nuestro, ya que se trata de un programa simple, así pues imagina como aumentaría este número conforme vayamos aumentando la dificultad del programa.
 
+Existen por tanto técnicas para realizar de forma óptima el testing de un proyecto, realizando únicamente los casos de pruebas estrictamente necesarios para que todos los requisitos del programa sean probados.
+
+Para ello usamos dos técnicas diferentes, each use (punto 5), en el que realizaremos tantos casos de pruebas como el número de valores que tome la variable con el máximo número de valores.
+
+Por otro lado, usamos la técnica pairwise (punto 6), en el que gracias a la utilización de esta técnica hemos pasado de tener que realizar 125 casos sólo 30 casos de pruebas quedando completamente probado todo el programa.
+
+Así pues, podemos concluir que realizar muchos casos de pruebas no garantiza el éxito (funcionalmente hablando) del programa, y que estas técnicas nos permiten ser lo más óptimos posibles, reduciendo la cantidad de fallos con el menor esfuerzo posible.
