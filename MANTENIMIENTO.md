@@ -90,3 +90,8 @@ Según lo debatido por los dos integrantes, el plan comienza el 21/12/2022 y fin
 
 
 
+----DESPÚES MEJORAR----------
+![image](https://user-images.githubusercontent.com/114437997/209100367-4b1e161a-51a1-4438-a949-b13f3198ae43.png) -mAGIC NUMBERS CORREGIDOS
+
+
+
